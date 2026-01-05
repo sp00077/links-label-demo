@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Links Labels | Asset Tracking & RFID (Demo)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap">
+    <div class="logo">Links Labels</div>
+    <nav class="nav">
+      <a href="#solutions">Solutions</a>
+      <a href="#industries">Industries</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="cta">Request Demo</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Asset Tracking & RFID Solutions for UAE Businesses</h1>
+    <p>Reduce losses, automate inventory, and gain real-time visibility with enterprise-grade asset intelligence.</p>
+    <div class="buttons">
+      <a class="btn primary" onclick="openChat()">Ask AI Assistant</a>
+      <a class="btn outline" href="#contact">Talk to an Expert</a>
+    </div>
+  </div>
+</section>
+
+<section id="solutions" class="section">
+  <div class="wrap grid">
+    <div class="card">
+      <h3>Asset Tracking Software</h3>
+      <p>Centralized visibility across locations with lifecycle tracking and reporting.</p>
+    </div>
+    <div class="card">
+      <h3>RFID & Barcode Systems</h3>
+      <p>Fast, accurate identification using RFID tags and barcode labels.</p>
+    </div>
+    <div class="card">
+      <h3>Inventory Management</h3>
+      <p>Automated audits, optimized stock levels, and reduced shrinkage.</p>
+    </div>
+  </div>
+</section>
+
+<section id="industries" class="section light">
+  <div class="wrap grid">
+    <div class="pill">Manufacturing</div>
+    <div class="pill">Logistics</div>
+    <div class="pill">Healthcare</div>
+    <div class="pill">Corporate Offices</div>
+    <div class="pill">Construction</div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap">
+    <h2>About Links Labels</h2>
+    <p>We help UAE enterprises improve efficiency and ROI with smart asset tracking, RFID systems, and inventory automation.</p>
+  </div>
+</section>
+
+<section id="contact" class="section light">
+  <div class="wrap">
+    <h2>Get Started</h2>
+    <p>Email: sales@linkslabels.ae</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">© 2026 Links Labels — Demo</div>
+</footer>
+
+<!-- Chatbot -->
+<div id="chatbot" class="chatbot hidden">
+  <div class="chat-head">
+    <span>AI Assistant</span>
+    <button onclick="closeChat()">×</button>
+  </div>
+  <div id="chatBody" class="chat-body">
+    <div class="msg ai">Hi! Ask me about asset tracking, RFID, or ROI.</div>
+  </div>
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Type your question..." />
+    <button onclick="sendMsg()">Send</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
